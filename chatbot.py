@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 # ==========================================
 
 # Dataset file (must exist in repo)
-DATASET_FILENAME = "1970_2021_DISASTERS.xlsx - emdat data.csv"
+DATASET_FILENAME = "1970-2021_DISASTERS.xlsx - emdat data.csv"
 
 # Configure Gemini ONCE using Streamlit Secrets
 try:
@@ -205,3 +205,4 @@ if user_query := st.chat_input("Ex: What was the deadliest earthquake in 2010?")
                 st.error(
                     f"⚠️ Error while executing analysis:\n\n`{str(e)}`"
                 )
+
